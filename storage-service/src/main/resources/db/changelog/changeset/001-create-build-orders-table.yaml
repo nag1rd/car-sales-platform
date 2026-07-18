@@ -1,0 +1,19 @@
+databaseChangeLog:
+  - changeSet:
+      id: 001-create-build-orders-table
+      author: codex
+      changes:
+        - createTable:
+            tableName: build_orders
+            columns:
+              - column: { name: id, type: UUID, constraints: { primaryKey: true, nullable: false } }
+              - column: { name: source_order_id, type: UUID, constraints: { nullable: false } }
+              - column: { name: source_order_type, type: VARCHAR(50), constraints: { nullable: false } }
+              - column: { name: car_id, type: UUID }
+              - column: { name: car_model_id, type: UUID }
+              - column: { name: required_component_ids, type: TEXT }
+              - column: { name: warehouse_admin_id, type: UUID }
+              - column: { name: status, type: VARCHAR(30), constraints: { nullable: false } }
+              - column: { name: created_at, type: TIMESTAMP, constraints: { nullable: false } }
+              - column: { name: updated_at, type: TIMESTAMP, constraints: { nullable: false } }
+              - column: { name: removed, type: BOOLEAN, defaultValueBoolean: false, constraints: { nullable: false } }

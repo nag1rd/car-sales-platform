@@ -1,0 +1,24 @@
+databaseChangeLog:
+  - changeSet:
+      id: 004-create-car-model-component-types-table
+      author: dmitriy
+      changes:
+        - createTable:
+            tableName: car_model_component_types
+            columns:
+              - column:
+                  name: car_model_id
+                  type: UUID
+                  constraints:
+                    nullable: false
+              - column:
+                  name: component_type
+                  type: VARCHAR(255)
+                  constraints:
+                    nullable: false
+        - addForeignKeyConstraint:
+            baseTableName: car_model_component_types
+            baseColumnNames: car_model_id
+            referencedTableName: car_models
+            referencedColumnNames: id
+            constraintName: fk_car_model_component_types_car_model

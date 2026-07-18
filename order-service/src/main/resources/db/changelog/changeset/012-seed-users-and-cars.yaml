@@ -1,0 +1,60 @@
+databaseChangeLog:
+  - changeSet:
+      id: 012-seed-users-and-cars
+      author: dmitriy
+      changes:
+        - insert:
+            tableName: users
+            columns:
+              - column: { name: id, value: "11111111-1111-1111-1111-111111111111" }
+              - column: { name: role, value: "Client" }
+              - column: { name: created_at, valueDate: "2026-04-06T12:00:00" }
+              - column: { name: updated_at, valueDate: "2026-04-06T12:00:00" }
+              - column: { name: removed, valueBoolean: false }
+
+        - insert:
+            tableName: users
+            columns:
+              - column: { name: id, value: "22222222-2222-2222-2222-222222222222" }
+              - column: { name: role, value: "Manager" }
+              - column: { name: created_at, valueDate: "2026-04-06T12:00:00" }
+              - column: { name: updated_at, valueDate: "2026-04-06T12:00:00" }
+              - column: { name: removed, valueBoolean: false }
+
+        - insert:
+            tableName: cars
+            columns:
+              - column: { name: id, value: "33333333-3333-3333-3333-333333333333" }
+              - column: { name: brand, value: "BMW" }
+              - column: { name: model, value: "320i" }
+              - column: { name: status, value: "Available" }
+              - column: { name: body_type, value: "Sedan" }
+              - column: { name: fuel_type, value: "Petrol" }
+              - column: { name: engine_power, valueNumeric: 184 }
+              - column: { name: engine_volume, valueNumeric: 2.0 }
+              - column: { name: gearbox_type, value: "Automatic" }
+              - column: { name: drive_type, value: "Rear" }
+              - column: { name: color, value: "Black" }
+              - column: { name: price, valueNumeric: 3000000 }
+              - column: { name: created_at, valueDate: "2026-04-06T12:00:00" }
+              - column: { name: updated_at, valueDate: "2026-04-06T12:00:00" }
+              - column: { name: removed, valueBoolean: false }
+
+        - insert:
+            tableName: cars
+            columns:
+              - column: { name: id, value: "44444444-4444-4444-4444-444444444444" }
+              - column: { name: brand, value: "Audi" }
+              - column: { name: model, value: "A4" }
+              - column: { name: status, value: "Available" }
+              - column: { name: body_type, value: "Sedan" }
+              - column: { name: fuel_type, value: "Petrol" }
+              - column: { name: engine_power, valueNumeric: 190 }
+              - column: { name: engine_volume, valueNumeric: 2.0 }
+              - column: { name: gearbox_type, value: "Automatic" }
+              - column: { name: drive_type, value: "Front" }
+              - column: { name: color, value: "White" }
+              - column: { name: price, valueNumeric: 3500000 }
+              - column: { name: created_at, valueDate: "2026-04-06T12:00:00" }
+              - column: { name: updated_at, valueDate: "2026-04-06T12:00:00" }
+              - column: { name: removed, valueBoolean: false }

@@ -1,0 +1,5 @@
+# Основной docker-compose для ЛР4 находится рядом: docker/docker-compose.yml
+# Этот файл оставлен для совместимости со старой структурой.
+
+include:
+  - docker-compose.yml

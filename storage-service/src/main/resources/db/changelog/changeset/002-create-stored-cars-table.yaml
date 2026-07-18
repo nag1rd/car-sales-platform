@@ -1,0 +1,10 @@
+databaseChangeLog:
+  - changeSet:
+      id: 002-create-stored-cars-table
+      author: codex
+      changes:
+        - createTable:
+            tableName: stored_cars
+            columns:
+              - column: { name: id, type: UUID, constraints: { primaryKey: true, nullable: false } }
+              - column: { name: available, type: BOOLEAN, defaultValueBoolean: true, constraints: { nullable: false } }

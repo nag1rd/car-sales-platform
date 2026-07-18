@@ -1,0 +1,10 @@
+databaseChangeLog:
+  - changeSet:
+      id: 005-create-processed-events-table
+      author: codex
+      changes:
+        - createTable:
+            tableName: processed_events
+            columns:
+              - column: { name: id, type: UUID, constraints: { primaryKey: true, nullable: false } }
+              - column: { name: processed_at, type: TIMESTAMP, constraints: { nullable: false } }

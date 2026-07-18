@@ -1,0 +1,46 @@
+databaseChangeLog:
+  - changeSet:
+      id: 007-add-stored-car-details
+      author: codex
+      changes:
+        - addColumn:
+            tableName: stored_cars
+            columns:
+              - column: { name: brand, type: VARCHAR(255), defaultValue: "Unknown", constraints: { nullable: false } }
+              - column: { name: model, type: VARCHAR(255), defaultValue: "Unknown", constraints: { nullable: false } }
+              - column: { name: body_type, type: VARCHAR(255), defaultValue: "Unknown", constraints: { nullable: false } }
+              - column: { name: fuel_type, type: VARCHAR(255), defaultValue: "Unknown", constraints: { nullable: false } }
+              - column: { name: engine_power, type: DOUBLE PRECISION, defaultValueNumeric: 0, constraints: { nullable: false } }
+              - column: { name: engine_volume, type: DOUBLE PRECISION, defaultValueNumeric: 0, constraints: { nullable: false } }
+              - column: { name: gearbox_type, type: VARCHAR(255), defaultValue: "Unknown", constraints: { nullable: false } }
+              - column: { name: drive_type, type: VARCHAR(255), defaultValue: "Unknown", constraints: { nullable: false } }
+              - column: { name: color, type: VARCHAR(255), defaultValue: "Unknown", constraints: { nullable: false } }
+              - column: { name: price, type: INT, defaultValueNumeric: 0, constraints: { nullable: false } }
+        - update:
+            tableName: stored_cars
+            columns:
+              - column: { name: brand, value: "BMW" }
+              - column: { name: model, value: "320i" }
+              - column: { name: body_type, value: "Sedan" }
+              - column: { name: fuel_type, value: "Petrol" }
+              - column: { name: engine_power, valueNumeric: 184 }
+              - column: { name: engine_volume, valueNumeric: 2.0 }
+              - column: { name: gearbox_type, value: "Automatic" }
+              - column: { name: drive_type, value: "Rear" }
+              - column: { name: color, value: "Black" }
+              - column: { name: price, valueNumeric: 3000000 }
+            where: "id = '33333333-3333-3333-3333-333333333333'"
+        - update:
+            tableName: stored_cars
+            columns:
+              - column: { name: brand, value: "Audi" }
+              - column: { name: model, value: "A4" }
+              - column: { name: body_type, value: "Sedan" }
+              - column: { name: fuel_type, value: "Petrol" }
+              - column: { name: engine_power, valueNumeric: 190 }
+              - column: { name: engine_volume, valueNumeric: 2.0 }
+              - column: { name: gearbox_type, value: "Automatic" }
+              - column: { name: drive_type, value: "Front" }
+              - column: { name: color, value: "White" }
+              - column: { name: price, valueNumeric: 3500000 }
+            where: "id = '44444444-4444-4444-4444-444444444444'"

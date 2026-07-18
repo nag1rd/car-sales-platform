@@ -1,0 +1,10 @@
+databaseChangeLog:
+  - changeSet:
+      id: 003-create-part-stocks-table
+      author: codex
+      changes:
+        - createTable:
+            tableName: part_stocks
+            columns:
+              - column: { name: id, type: UUID, constraints: { primaryKey: true, nullable: false } }
+              - column: { name: quantity, type: INT, constraints: { nullable: false } }

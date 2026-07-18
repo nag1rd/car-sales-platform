@@ -1,0 +1,24 @@
+databaseChangeLog:
+  - changeSet:
+      id: 006-create-component-option-compatible-models-table
+      author: dmitriy
+      changes:
+        - createTable:
+            tableName: component_option_compatible_models
+            columns:
+              - column:
+                  name: component_option_id
+                  type: UUID
+                  constraints:
+                    nullable: false
+              - column:
+                  name: car_model_id
+                  type: UUID
+                  constraints:
+                    nullable: false
+        - addForeignKeyConstraint:
+            baseTableName: component_option_compatible_models
+            baseColumnNames: component_option_id
+            referencedTableName: component_options
+            referencedColumnNames: id
+            constraintName: fk_component_option_compatible_models_option

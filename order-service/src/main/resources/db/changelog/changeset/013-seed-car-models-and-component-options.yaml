@@ -1,0 +1,37 @@
+databaseChangeLog:
+  - changeSet:
+      id: 013-seed-car-models-and-component-options
+      author: dmitriy
+      changes:
+        - insert:
+            tableName: car_models
+            columns:
+              - column: { name: id, value: "55555555-5555-5555-5555-555555555555" }
+              - column: { name: brand, value: "BMW" }
+              - column: { name: model, value: "320i" }
+              - column: { name: price, valueNumeric: 2800000 }
+              - column: { name: created_at, valueDate: "2026-04-10T12:00:00" }
+              - column: { name: updated_at, valueDate: "2026-04-10T12:00:00" }
+              - column: { name: removed, valueBoolean: false }
+
+        - insert:
+            tableName: component_options
+            columns:
+              - column: { name: id, value: "66666666-6666-6666-6666-666666666666" }
+              - column: { name: type, value: "Interior" }
+              - column: { name: name, value: "Leather seats" }
+              - column: { name: price, valueNumeric: 120000 }
+              - column: { name: created_at, valueDate: "2026-04-10T12:00:00" }
+              - column: { name: updated_at, valueDate: "2026-04-10T12:00:00" }
+              - column: { name: removed, valueBoolean: false }
+
+        - insert:
+            tableName: component_options
+            columns:
+              - column: { name: id, value: "77777777-7777-7777-7777-777777777777" }
+              - column: { name: type, value: "Wheels" }
+              - column: { name: name, value: "18 inch wheels" }
+              - column: { name: price, valueNumeric: 90000 }
+              - column: { name: created_at, valueDate: "2026-04-10T12:00:00" }
+              - column: { name: updated_at, valueDate: "2026-04-10T12:00:00" }
+              - column: { name: removed, valueBoolean: false }
